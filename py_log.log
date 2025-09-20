@@ -1,0 +1,29 @@
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): cataas.com:443
+DEBUG:urllib3.connectionpool:https://cataas.com:443 "GET /api/count HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): cataas.com:443
+DEBUG:urllib3.connectionpool:https://cataas.com:443 "GET /api/cats?limit=5&skip=0 HTTP/1.1" 200 None
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): cataas.com:443
+DEBUG:urllib3.connectionpool:https://cataas.com:443 "GET /cat/04eEQhDfAL8l5nt3/says/a1 HTTP/1.1" 200 76042
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): cloud-api.yandex.net:443
+DEBUG:urllib3.connectionpool:https://cloud-api.yandex.net:443 "POST /v1/disk/resources/upload?path=fpy-134%2Fa1.jpg&url=https%3A%2F%2Fcataas.com%2Fcat%2F04eEQhDfAL8l5nt3%2Fsays%2Fa1 HTTP/1.1" 202 156
+DEBUG:root:<Response [202]>
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): cataas.com:443
+DEBUG:urllib3.connectionpool:https://cataas.com:443 "GET /cat/05Xd4JtN14983pns/says/a2 HTTP/1.1" 200 210553
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): cloud-api.yandex.net:443
+DEBUG:urllib3.connectionpool:https://cloud-api.yandex.net:443 "POST /v1/disk/resources/upload?path=fpy-134%2Fa2.jpg&url=https%3A%2F%2Fcataas.com%2Fcat%2F05Xd4JtN14983pns%2Fsays%2Fa2 HTTP/1.1" 202 156
+DEBUG:root:<Response [202]>
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): cataas.com:443
+DEBUG:urllib3.connectionpool:https://cataas.com:443 "GET /cat/09wFxpacQzvf9jfM/says/a3 HTTP/1.1" 200 46363
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): cloud-api.yandex.net:443
+DEBUG:urllib3.connectionpool:https://cloud-api.yandex.net:443 "POST /v1/disk/resources/upload?path=fpy-134%2Fa3.jpg&url=https%3A%2F%2Fcataas.com%2Fcat%2F09wFxpacQzvf9jfM%2Fsays%2Fa3 HTTP/1.1" 202 156
+DEBUG:root:<Response [202]>
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): cataas.com:443
+DEBUG:urllib3.connectionpool:https://cataas.com:443 "GET /cat/0B2g7aTANObiqPJJ/says/a4 HTTP/1.1" 200 44687
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): cloud-api.yandex.net:443
+DEBUG:urllib3.connectionpool:https://cloud-api.yandex.net:443 "POST /v1/disk/resources/upload?path=fpy-134%2Fa4.jpg&url=https%3A%2F%2Fcataas.com%2Fcat%2F0B2g7aTANObiqPJJ%2Fsays%2Fa4 HTTP/1.1" 202 156
+DEBUG:root:<Response [202]>
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): cataas.com:443
+DEBUG:urllib3.connectionpool:https://cataas.com:443 "GET /cat/0BTTVEVWXNyOgXYd/says/a5 HTTP/1.1" 200 61925
+DEBUG:urllib3.connectionpool:Starting new HTTPS connection (1): cloud-api.yandex.net:443
+DEBUG:urllib3.connectionpool:https://cloud-api.yandex.net:443 "POST /v1/disk/resources/upload?path=fpy-134%2Fa5.jpg&url=https%3A%2F%2Fcataas.com%2Fcat%2F0BTTVEVWXNyOgXYd%2Fsays%2Fa5 HTTP/1.1" 202 156
+DEBUG:root:<Response [202]>
